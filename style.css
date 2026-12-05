@@ -65,4 +65,11 @@
     .hp-table--wide thead th { white-space: normal; }
     .hp-table--wide { font-size: 14px; }
     .hp-table--wide tfoot .kk-amount-icon { display: none; }
+    /* Fit 10,500,000 at 320px: tables run to the card edges, the wide one gets tighter cells */
+    .hp-slide .kk-table-wrap { margin-inline: calc(var(--space-5) * -1); }
+    .hp-slide .kk-table :is(th, td):first-child { padding-left: var(--space-3); }
+    .hp-slide .kk-table :is(th, td):last-child { padding-right: var(--space-3); }
+    .hp-slide .hp-table--wide :is(th, td) { padding-inline: var(--space-1); }
+    .hp-slide .hp-table--wide :is(th, td):first-child { padding-left: var(--space-2); }
+    .hp-slide .hp-table--wide :is(th, td):last-child { padding-right: var(--space-2); }
 }
